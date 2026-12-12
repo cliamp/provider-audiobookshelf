@@ -2,8 +2,8 @@
   "abi": 1,
   "id": "audiobookshelf",
   "name": "Audiobookshelf",
-  "version": "1.0.0",
-  "description": "Audiobookshelf music provider for cliamp",
+  "version": "1.1.0",
+  "description": "Resume books and podcasts on your Audiobookshelf server.",
   "permissions": [
     "provider",
     "http",
@@ -45,16 +45,16 @@
   "fields": [
     {
       "key": "url",
-      "label": "Url"
+      "label": "Server URL"
     },
     {
       "key": "token",
-      "label": "Token",
+      "label": "API token",
       "secret": true
     },
     {
       "key": "user",
-      "label": "User"
+      "label": "Username"
     },
     {
       "key": "password",

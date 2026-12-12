@@ -1,0 +1,29 @@
+{
+  "intro": "Resume books and podcasts on your Audiobookshelf server.",
+  "needs": [
+    "Server URL",
+    "An API token or a username and password"
+  ],
+  "next": "For a private server, list its IP and port in [plugins] allowed_private_addresses.",
+  "fields": {
+    "url": {
+      "help": "Include the scheme and port, for example http://192.168.1.20:13378.",
+      "required": true
+    },
+    "token": {
+      "help": "Use a token or leave this blank and fill in the next two fields."
+    },
+    "user": {
+      "help": "Required when you do not use a token.",
+      "required_unless": "token"
+    },
+    "password": {
+      "help": "Use the password for this server account.",
+      "required_unless": "token"
+    },
+    "libraries": {
+      "help": "Optional. Separate library names with commas. Leave blank for all libraries."
+    }
+  },
+  "shortcut": "B"
+}
