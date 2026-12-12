@@ -1,0 +1,69 @@
+{
+  "abi": 1,
+  "id": "audiobookshelf",
+  "name": "Audiobookshelf",
+  "version": "1.0.0",
+  "description": "Audiobookshelf music provider for cliamp",
+  "permissions": [
+    "provider",
+    "http",
+    "credentials"
+  ],
+  "commands": [
+    "check"
+  ],
+  "provider": {
+    "features": [
+      "search",
+      "artists",
+      "albums",
+      "refresh",
+      "progress",
+      "position",
+      "resume",
+      "resolve"
+    ],
+    "labels": [
+      "Author",
+      "Book"
+    ],
+    "album_sort": [
+      {
+        "id": "title",
+        "name": "By Title"
+      },
+      {
+        "id": "addedAt",
+        "name": "Recently Added"
+      },
+      {
+        "id": "author",
+        "name": "By Author"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "url",
+      "label": "Url"
+    },
+    {
+      "key": "token",
+      "label": "Token",
+      "secret": true
+    },
+    {
+      "key": "user",
+      "label": "User"
+    },
+    {
+      "key": "password",
+      "label": "Password",
+      "secret": true
+    },
+    {
+      "key": "libraries",
+      "label": "Libraries"
+    }
+  ]
+}
